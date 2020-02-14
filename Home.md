@@ -6,6 +6,9 @@ A project manager for c++
 
 *cpppm* is c++ project manager (not a build system), it aims to provide an easy way to craft c++ projects for building, running, testing and managing dependencies somewhat like *npm* does for *node*.
 
+*cpppm* focuses on giving the whole flexibility of python for managing your project. Like so you can mix it with any other
+python package for crafting amazing projects.
+
 ## Installation
 *cpppm* is available on [PyPi](https://pypi.org/project/cpppm)
 ```bash
