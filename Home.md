@@ -1,0 +1,35 @@
+# Wellcome to **cpppm** Wiki !
+> A project manager for c++
+
+***
+
+## What is *cpppm*
+
+*cpppm* is c++ project manager (not a build system), it aims to provide an easy way to craft c++ projects for building, running, testing and managing dependencies somewhat like *npm* does for *node*.
+
+## Quick start
+
+- main.cpp
+```cpp
+#include <iostream>
+
+int main(int argc, char** argv) {
+    std::cout << "Hello " << argc > 1 ? argv[1] : "world" << " !\n";
+    return 0;
+}
+```
+- *project.py*:
+```python
+from cpppm import Project, main
+
+project = Project('Hellocpppm')
+hello = project.executable('hello')
+hello.sources = 'main.cpp'
+main()
+```
+
+Now you can run your *hello* target:
+```bash
+$ python ./project.py run hello cpppm
+Hello cpppm !
+```
