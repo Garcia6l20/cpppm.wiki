@@ -30,8 +30,8 @@ int main(int argc, char** argv) {
 ```python
 from cpppm import Project, main
 
-project = Project('Hellocpppm')
-hello = project.executable('hello')
+project = Project('hello')
+hello = project.main_executable()
 hello.sources = 'main.cpp'
 if __name__ == '__main__':
     main()
